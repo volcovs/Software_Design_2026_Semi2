@@ -1,13 +1,11 @@
 package com.example.ordersmicroservice.model;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 @Entity
 @Table(name="order_line")
-@NoArgsConstructor
-@AllArgsConstructor
+@Data
 public class OrderLine {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
